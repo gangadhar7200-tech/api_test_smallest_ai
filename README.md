@@ -29,10 +29,10 @@ The current suite includes the following test modules and scenarios:
 
 ### Extended happy-path and structural validations
 - test_extended_e2e.py
-  - TC-08: parameter tuning chain with custom TTS settings and WAV output validation
-  - TC-09: complex lexicon roundtrip covering numbers, acronyms, and punctuation
-  - TC-10: long-form audio validation to ensure no truncation occurs
-  - TC-11: structural assertions such as audio signature validation, transcript consistency, confidence handling, and cleanup behavior
+  - TC-1: parameter tuning chain with custom TTS settings and WAV output validation
+  - TC-2: complex lexicon roundtrip covering numbers, acronyms, and punctuation
+  - TC-3: long-form audio validation to ensure no truncation occurs
+  - TC-4: structural assertions such as audio signature validation, transcript consistency, confidence handling, and cleanup behavior
 
 ## Prerequisites
 
